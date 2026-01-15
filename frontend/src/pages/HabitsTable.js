@@ -417,26 +417,26 @@ const HabitsTable = () => {
                 <div className="space-y-2">
                   <Label className="font-mono text-xs uppercase tracking-wider text-zinc-400">Type</Label>
                   <Select value={formData.type} onValueChange={(value) => setFormData({ ...formData, type: value })}>
-                    <SelectTrigger>
+                    <SelectTrigger data-testid="edit-habit-type-select">
                       <SelectValue />
                     </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="Habit">Habit</SelectItem>
-                      <SelectItem value="Study Task">Study Task</SelectItem>
-                      <SelectItem value="Goal">Goal</SelectItem>
+                    <SelectContent className="z-[100]" data-testid="edit-habit-type-options">
+                      <SelectItem value="Habit" data-testid="edit-type-option-habit">Habit</SelectItem>
+                      <SelectItem value="Study Task" data-testid="edit-type-option-study">Study Task</SelectItem>
+                      <SelectItem value="Goal" data-testid="edit-type-option-goal">Goal</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
                 <div className="space-y-2">
                   <Label className="font-mono text-xs uppercase tracking-wider text-zinc-400">Frequency</Label>
                   <Select value={formData.frequency} onValueChange={(value) => setFormData({ ...formData, frequency: value })}>
-                    <SelectTrigger>
+                    <SelectTrigger data-testid="edit-habit-frequency-select">
                       <SelectValue />
                     </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="Daily">Daily</SelectItem>
-                      <SelectItem value="Weekly">Weekly</SelectItem>
-                      <SelectItem value="Custom">Custom</SelectItem>
+                    <SelectContent className="z-[100]" data-testid="edit-habit-frequency-options">
+                      <SelectItem value="Daily" data-testid="edit-frequency-option-daily">Daily</SelectItem>
+                      <SelectItem value="Weekly" data-testid="edit-frequency-option-weekly">Weekly</SelectItem>
+                      <SelectItem value="Custom" data-testid="edit-frequency-option-custom">Custom</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -445,13 +445,13 @@ const HabitsTable = () => {
                 <div className="space-y-2">
                   <Label className="font-mono text-xs uppercase tracking-wider text-zinc-400">Status</Label>
                   <Select value={formData.status} onValueChange={(value) => setFormData({ ...formData, status: value })}>
-                    <SelectTrigger>
+                    <SelectTrigger data-testid="edit-habit-status-select">
                       <SelectValue />
                     </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="Not Started">Not Started</SelectItem>
-                      <SelectItem value="In Progress">In Progress</SelectItem>
-                      <SelectItem value="Completed">Completed</SelectItem>
+                    <SelectContent className="z-[100]" data-testid="edit-habit-status-options">
+                      <SelectItem value="Not Started" data-testid="edit-status-option-not-started">Not Started</SelectItem>
+                      <SelectItem value="In Progress" data-testid="edit-status-option-in-progress">In Progress</SelectItem>
+                      <SelectItem value="Completed" data-testid="edit-status-option-completed">Completed</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>

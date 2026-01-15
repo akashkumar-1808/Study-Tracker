@@ -198,10 +198,10 @@ const HabitsTable = () => {
                       <SelectTrigger data-testid="habit-type-select">
                         <SelectValue />
                       </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="Habit">Habit</SelectItem>
-                        <SelectItem value="Study Task">Study Task</SelectItem>
-                        <SelectItem value="Goal">Goal</SelectItem>
+                      <SelectContent className="z-[100]" data-testid="habit-type-options">
+                        <SelectItem value="Habit" data-testid="type-option-habit">Habit</SelectItem>
+                        <SelectItem value="Study Task" data-testid="type-option-study">Study Task</SelectItem>
+                        <SelectItem value="Goal" data-testid="type-option-goal">Goal</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>
@@ -211,10 +211,10 @@ const HabitsTable = () => {
                       <SelectTrigger data-testid="habit-frequency-select">
                         <SelectValue />
                       </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="Daily">Daily</SelectItem>
-                        <SelectItem value="Weekly">Weekly</SelectItem>
-                        <SelectItem value="Custom">Custom</SelectItem>
+                      <SelectContent className="z-[100]" data-testid="habit-frequency-options">
+                        <SelectItem value="Daily" data-testid="frequency-option-daily">Daily</SelectItem>
+                        <SelectItem value="Weekly" data-testid="frequency-option-weekly">Weekly</SelectItem>
+                        <SelectItem value="Custom" data-testid="frequency-option-custom">Custom</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>

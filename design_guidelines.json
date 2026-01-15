@@ -1,0 +1,153 @@
+{
+  "identity": {
+    "name": "E1",
+    "persona": "The Anti-AI Designer",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ]
+  },
+  "design_system": {
+    "theme": "light",
+    "typography": {
+      "font_family": {
+        "headings": "JetBrains Mono, monospace",
+        "body": "Inter, sans-serif",
+        "accent": "Playfair Display, serif"
+      },
+      "usage": {
+        "h1": "font-mono text-4xl font-bold tracking-tight text-zinc-900",
+        "h2": "font-mono text-2xl font-semibold tracking-tight text-zinc-800",
+        "h3": "font-mono text-xl font-medium text-zinc-800",
+        "body": "font-sans text-base text-zinc-600 leading-relaxed",
+        "caption": "font-sans text-sm text-zinc-500",
+        "label": "font-mono text-xs uppercase tracking-wider text-zinc-400"
+      }
+    },
+    "colors": {
+      "palette_name": "Academic Minimalist",
+      "primary": {
+        "default": "#18181b",
+        "foreground": "#ffffff"
+      },
+      "background": {
+        "default": "#ffffff",
+        "subtle": "#fafafa",
+        "canvas": "#f4f4f5"
+      },
+      "accent": {
+        "blue": "#e0f2fe",
+        "blue_text": "#0284c7",
+        "green": "#dcfce7",
+        "green_text": "#16a34a",
+        "red": "#fee2e2",
+        "red_text": "#dc2626",
+        "orange": "#ffedd5",
+        "orange_text": "#ea580c",
+        "purple": "#f3e8ff",
+        "purple_text": "#9333ea"
+      },
+      "border": {
+        "default": "#e4e4e7",
+        "active": "#a1a1aa"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-8",
+      "element_gap": "gap-4"
+    },
+    "visual_enhancers": {
+      "radius": "rounded-md",
+      "shadows": "shadow-sm",
+      "borders": "border border-zinc-200",
+      "glass": "bg-white/80 backdrop-blur-md border-b border-zinc-200/50"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-zinc-900 text-white hover:bg-zinc-800 rounded-md px-4 py-2 font-medium transition-all active:scale-95",
+      "secondary": "bg-white text-zinc-900 border border-zinc-200 hover:bg-zinc-50 rounded-md px-4 py-2 font-medium transition-all active:scale-95",
+      "ghost": "bg-transparent text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 rounded-md px-3 py-2 transition-colors"
+    },
+    "cards": {
+      "default": "bg-white border border-zinc-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-200",
+      "interactive": "group cursor-pointer bg-white border border-zinc-200 rounded-lg p-6 hover:border-zinc-400 transition-all duration-200"
+    },
+    "inputs": {
+      "default": "flex h-10 w-full rounded-md border border-zinc-200 bg-white px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-zinc-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "tables": {
+      "wrapper": "relative w-full overflow-auto rounded-md border border-zinc-200",
+      "header": "bg-zinc-50 text-zinc-500 font-mono text-xs uppercase tracking-wider",
+      "row": "border-b border-zinc-100 hover:bg-zinc-50/50 transition-colors"
+    }
+  },
+  "layout_strategies": {
+    "dashboard_grid": {
+      "type": "bento",
+      "classes": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "items": {
+        "hero": "col-span-1 md:col-span-2 lg:col-span-2 row-span-2",
+        "stats": "col-span-1",
+        "list": "col-span-1 md:col-span-2 lg:col-span-1 row-span-2"
+      }
+    },
+    "page_structure": {
+      "wrapper": "min-h-screen bg-white text-zinc-900 font-sans",
+      "main": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8"
+    }
+  },
+  "assets": {
+    "images": {
+      "dashboard_cover": {
+        "url": "https://images.unsplash.com/photo-1721383168321-a013f8ae890f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwc3R1ZHklMjBkZXNrJTIwY2FsbXxlbnwwfHx8fDE3Njg0ODMwMzh8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Minimalist study desk with plant",
+        "usage": "Hero section background or dashboard header cover"
+      },
+      "empty_state_habits": {
+        "url": "https://images.unsplash.com/photo-1761888856976-c4bc8303f65f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMHNoYXBlcyUyMHNvZnQlMjBjb2xvcnMlMjBtaW5pbWFsaXN0fGVufDB8fHx8MTc2ODQ4MzA0MXww&ixlib=rb-4.1.0&q=85",
+        "alt": "Soft orange abstract shapes",
+        "usage": "Empty state for habit list"
+      },
+      "empty_state_tasks": {
+        "url": "https://images.unsplash.com/photo-1762433813475-e6b761cc23d0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMHNoYXBlcyUyMHNvZnQlMjBjb2xvcnMlMjBtaW5pbWFsaXN0fGVufDB8fHx8MTc2ODQ4MzA0MXww&ixlib=rb-4.1.0&q=85",
+        "alt": "Geometric shapes in neutral tones",
+        "usage": "Empty state for task list"
+      },
+      "login_bg": {
+        "url": "https://images.unsplash.com/photo-1760278042149-bbed9b84ba81?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw0fHxtaW5pbWFsaXN0JTIwc3R1ZHklMjBkZXNrJTIwY2FsbXxlbnwwfHx8fDE3Njg0ODMwMzh8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Desk setup with monitor",
+        "usage": "Split screen background for login page"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-width={1.5} className='w-5 h-5'"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use 'JetBrains Mono' for all headings (h1-h3) and data labels to give a 'Notion/Developer' aesthetic.",
+    "Use 'Inter' for body text for maximum readability.",
+    "Implement a 'Bento Grid' layout for the Dashboard.",
+    "Use the provided Unsplash images for covers and empty states.",
+    "Customize Shadcn components to be 'flatter' - reduce corner radius to 'rounded-md' or 'rounded-sm' and use lighter borders.",
+    "For the Habit Tracker, use a dense table layout with inline checkboxes.",
+    "Ensure the 'AI Assistant' panel is a clean, sidebar or floating drawer implementation.",
+    "STRICTLY follow the 'Light Mode' constraint. Do not implement dark mode toggles for this MVP.",
+    "Use 'sonner' for all notifications (success/error states).",
+    "Add 'data-testid' to all interactive elements."
+  ],
+  "universal_guidelines": [
+    "Do not use generic centered layouts.",
+    "Create depth through layered design elements (z-index).",
+    "Use glass-morphism effects sparingly (e.g., sticky headers).",
+    "Every interaction needs micro-animations (hover, active, focus).",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Never use AI assistant Emoji characters for icons."
+  ]
+}
